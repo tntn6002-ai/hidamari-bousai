@@ -77,7 +77,7 @@ export function Plan({ bases, items, planBase, setPlanBase, onUpdateBase, onAddB
               <input
                 value={newName}
                 onChange={e => setNewName(e.target.value)}
-                placeholder="例：次女の職場、次女夫の職場"
+                placeholder="例：職場、実家"
                 className="mt-1 w-full px-3 py-2 rounded-xl border border-orange-200 text-sm focus:outline-none focus:ring-2 focus:ring-amber-300 bg-white"
               />
             </label>

@@ -121,7 +121,7 @@ export function Hazard({ bases, onUpdateBase }: HazardProps) {
             value={searchQuery}
             onChange={e => setSearchQuery(e.target.value)}
             onKeyDown={e => e.key === 'Enter' && handleSearch()}
-            placeholder="地名・駅名・住所（例：大阪府八尾市）"
+            placeholder="地名・駅名・住所（例：〇〇市△△町、最寄り駅名でも可）"
             className="flex-1 px-3 py-2 rounded-xl border border-orange-200 text-sm focus:outline-none focus:ring-2 focus:ring-amber-300"
           />
           <button
